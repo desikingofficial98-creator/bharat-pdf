@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Bharat PDF – Premium PDF Tools</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PDF Libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Bharat PDF</h1>
+  <p>भारत का प्रीमियम और फ्री PDF टूल्स प्लेटफॉर्म</p>
+</header>
+
+<main class="card">
+
+  <label>PDF Tool चुनें</label>
+  <select id="tool">
+    <option value="">Select Tool</option>
+    <option value="img2pdf">Image to PDF</option>
+    <option value="pdf2img">PDF to Image</option>
+    <option value="merge">Merge PDF</option>
+    <option value="split">Split PDF</option>
+    <option value="compress">Compress PDF</option>
+    <option value="pdf2word">PDF to Word (Text)</option>
+    <option value="word2pdf">Word to PDF</option>
+    <option value="rotate">Rotate PDF</option>
+    <option value="protect">Protect PDF</option>
+    <option value="unlock">Unlock PDF</option>
+  </select>
+
+  <label>File चुनें</label>
+  <input type="file" id="files" multiple>
+
+  <button onclick="runTool()">PROCESS FILE</button>
+
+  <div id="status"></div>
+
+</main>
+
+<footer>
+  © 2026 Bharat PDF • Made in India
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
